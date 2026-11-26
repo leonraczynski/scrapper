@@ -1,4 +1,6 @@
-<h1><img src="assets/scrapper-logo.png" width="36" height="36" align="middle" alt=""> Scrapper</h1>
+# ![Scrapper](assets/scrapper-readme-heading.svg)
+
+![Core: C++20](https://img.shields.io/badge/Core-C%2B%2B20-2b5b84?style=flat&logo=cplusplus&logoColor=white) ![Platform: Windows 11 x64](https://img.shields.io/badge/Platform-Windows%2011%20x64-0068a8?style=flat) ![API: Win32](https://img.shields.io/badge/API-Win32-087e83?style=flat) ![Build: PowerShell](https://img.shields.io/badge/Build-PowerShell-9b4d26?style=flat) ![Toolchain: MSVC](https://img.shields.io/badge/Toolchain-MSVC-6e4695?style=flat) ![Installer: Inno Setup](https://img.shields.io/badge/Installer-Inno%20Setup-305992?style=flat)
 
 Author: Leon Raczyński
 

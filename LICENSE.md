@@ -1,27 +1,27 @@
-# Licencja niekomercyjna Scrappera
+# Scrapper Noncommercial License
 
 Copyright © 2026 Leon Raczyński
 
-Licencja obejmuje kod źródłowy, skompilowane wersje i materiały projektu Scrapper, do których prawa przysługują właścicielowi projektu.
+This license covers Scrapper's source code, compiled versions, and project materials to which the project owner holds the rights.
 
-## Dozwolone korzystanie
+## Permitted use
 
-Właściciel praw udziela nieodpłatnej, niewyłącznej licencji na korzystanie ze Scrappera, kopiowanie go, modyfikowanie oraz bezpłatne rozpowszechnianie oryginału i zmodyfikowanych wersji wyłącznie w celach niekomercyjnych. Każda rozpowszechniana kopia musi zawierać treść tej licencji oraz istniejące informacje o prawach autorskich. Zmodyfikowane wersje należy wyraźnie oznaczyć jako zmienione.
+The copyright holder grants a royalty-free, nonexclusive license to use, copy, modify, and distribute Scrapper and modified versions free of charge and solely for noncommercial purposes. Each distributed copy must include the text of this license and any existing copyright notices. Modified versions must be clearly identified as modified.
 
-## Zakaz wykorzystania komercyjnego
+## Commercial use prohibition
 
-Bez odrębnej pisemnej zgody właściciela praw zabronione są w szczególności:
+Without separate written permission from the copyright holder, the following activities are prohibited, among others.
 
-- Sprzedaż, odpłatne licencjonowanie, wynajem oraz pobieranie opłat za dostęp do Scrappera, jego kopii lub wersji zmodyfikowanych.
-- Dołączanie Scrappera do płatnego produktu, usługi lub pakietu oraz wykorzystywanie go do świadczenia odpłatnych usług.
-- Inne wykorzystanie Scrappera w celu uzyskania bezpośredniej lub pośredniej korzyści handlowej.
+- Selling, licensing for a fee, renting, or charging for access to Scrapper, copies of Scrapper, or modified versions.
+- Including Scrapper in a paid product, service, or bundle, or using it to provide paid services.
+- Otherwise using Scrapper to obtain a direct or indirect commercial benefit.
 
-Ograniczenia dotyczą zarówno wersji źródłowej, jak i skompilowanej. Właściciel praw zachowuje wszystkie prawa, których wyraźnie nie udzielił w tej licencji.
+These restrictions apply to both source and compiled versions. The copyright holder reserves all rights not expressly granted under this license.
 
-## Materiały osób trzecich
+## Third-party materials
 
-Czcionka Inter podlega odrębnej licencji SIL Open Font License 1.1, dołączonej w pliku [Inter-OFL.txt](assets/fonts/Inter-OFL.txt).
+The Inter font is subject to the separate SIL Open Font License 1.1, included in [Inter-OFL.txt](assets/fonts/Inter-OFL.txt).
 
-## Odpowiedzialność
+## Liability
 
-Scrapper jest udostępniany w stanie, w jakim się znajduje. W zakresie dozwolonym przez prawo właściciel praw nie udziela gwarancji ani nie odpowiada za szkody wynikające z korzystania z aplikacji. Licencja nie ogranicza uprawnień wynikających z bezwzględnie obowiązujących przepisów prawa.
+Scrapper is provided as is. To the extent permitted by law, the copyright holder makes no warranties and is not liable for damages arising from the use of the application. This license does not limit rights arising from mandatory provisions of law.
