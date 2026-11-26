@@ -1,0 +1,31 @@
+#include <winres.h>
+#include "scrapper-version.h"
+
+#include "resource.h"
+
+IDI_SCRAPPER ICON "scrapper.ico"
+IDR_INTER_REGULAR RCDATA "fonts/Inter-Regular.ttf"
+IDR_INTER_LICENSE RCDATA "fonts/Inter-OFL.txt"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION SCRAPPER_VERSION_NUMBERS
+PRODUCTVERSION SCRAPPER_VERSION_NUMBERS
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Scrapper"
+            VALUE "FileVersion", SCRAPPER_VERSION_TEXT
+            VALUE "ProductName", "Scrapper"
+            VALUE "ProductVersion", SCRAPPER_VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
